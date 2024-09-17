@@ -44,8 +44,13 @@ Herramientas de software:
 * Figma
 * PowerBI
 * Unity
+* Cisco Packet Tracer
+* WireShark
 * Tableau
 * PowerApps
+* Postman
+* Editores de Texto (Visual Studio, Visual Studio Code, NeoVim)
+
 
 
 # (Desarrollador) Alejandro Negrete
