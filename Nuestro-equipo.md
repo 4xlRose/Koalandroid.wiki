@@ -99,7 +99,6 @@ Habilidades:
 * Pensamiento analítico
 * Adaptabilidad 
 * Administración de base de datos
-* Front-End
 
 Lenguajes de alto dominio:
 * Python
