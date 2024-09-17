@@ -1,1 +1,0 @@
-¡Bienvenidos! Somos Koalandroids
