@@ -23,12 +23,13 @@ Habilidades:
 * Comunicación
 * Organización
 * Versatilidad
-*Trabajo en equipo
-*Subdivisión de problemas
-*Elaboración de Front-End/Back-End
-*Modelo de comportamientos 
-*Análisis de datos
-*Uso de metodologías ágiles (SCRUM)
+* Trabajo en equipo
+* Subdivisión de problemas
+* Manejo de estándares de la IEEE e ISO
+* Elaboración de Front-End/Back-End
+* Modelo de comportamientos 
+* Análisis de datos
+* Uso de metodologías ágiles (SCRUM)
 
 
 Lenguajes de alto dominio:
