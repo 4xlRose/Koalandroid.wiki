@@ -23,20 +23,19 @@ Habilidades:
 * Comunicación
 * Organización
 * Versatilidad
-* Trabajo en equipo
-* Subdivisión de problemas
-* Manejo de estándares de la IEEE e ISO
-* Elaboración de Front-End/Back-End
-* Modelo de comportamientos 
-* Análisis de datos
-* Uso de metodologías ágiles (SCRUM)
+*Trabajo en equipo
+*Subdivisión de problemas
+*Elaboración de Front-End/Back-End
+*Modelo de comportamientos 
+*Análisis de datos
+*Uso de metodologías ágiles (SCRUM)
 
 
 Lenguajes de alto dominio:
 * C++
 * Python
 * C#
-*HTML/CSS
+* HTML/CSS
 
 Herramientas de software:
 * DBeaver
@@ -56,10 +55,30 @@ Herramientas de software:
 
 # (Desarrollador) Alejandro Negrete
 Habilidades:
+* Comunicación efectiva
+* Trabajo bajo presión
+* Adaptación rápida a diferentes ambientes de trabajo
+* Entrenamiento de aprendices
+* Especialización en Back-End
 
 Lenguajes de alto dominio:
+* C#
+* Python
+* HTML
+* C++
+* Javascript
+* C
 
 Herramientas de software:
+* Unity
+* Unity Version Control
+* Cisco Packet Tracer
+* Wireshark
+* DBeaver
+* MySQL
+* Visual Studio
+* Visual Studio Code
+* Sublime Text
 
 # (Desarrollador) Hugo Pérez
 Habilidades:
@@ -75,11 +94,23 @@ Herramientas de software:
 
 
 # (Desarrollador) María Quetzalli
-Habilidades:
+* Habilidades:
+* Comunicación efectiva
+* Trabajo en equipo
+* Pensamiento analítico
+* Adaptabilidad 
+* Administración de base de datos
+* Front-End
 
 Lenguajes de alto dominio:
+* Python
+* C++
 
 Herramientas de software:
+* VS code 
+* Unity
+* PyCharm
+* Cisco Packet Tracer
 
 # (Desarrollador) Victor Escalante
 Habilidades:
