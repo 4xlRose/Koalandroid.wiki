@@ -38,7 +38,7 @@ Lenguajes de alto dominio:
 *HTML/CSS
 
 Herramientas de software:
-* DBeaver
+*DBeaver
 *MySQL
 *MATLAB
 *Figma
