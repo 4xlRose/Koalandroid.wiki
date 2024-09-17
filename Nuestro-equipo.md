@@ -53,7 +53,29 @@ Herramientas de software:
 
 # (Desarrollador) Victor Escalante
 Habilidades:
+*Trabajo bajo presión
+* Creatividad
+* Administración del tiempo
+* Uso de metodologías ágiles (Scrum)
+* Manejo e Integración de Estandares Internacionales (ISO)
+* Front-END (uso de estandares,)
+* Back-END ( Control de API publica y privada)
+* Administración de Base de Datos (SQL en Dbeaver  y Terminal)
+* Redes e Infraestructura (CCNA2)
 
 Lenguajes de alto dominio:
+* C
+* C++
+* C#
+* CSS 
+* <html>
+* Python
 
 Herramientas de software:
+* Cisco Packet Tracer
+* Unity Engine (3d-Core) 
+* WireShark 
+* Azure Suite 
+* Dbeaver 
+* OpenFireSuite
+* Editores de Texto (VS Code, Sublime Text)
