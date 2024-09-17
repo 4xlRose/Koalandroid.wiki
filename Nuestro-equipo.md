@@ -40,7 +40,6 @@ Lenguajes de alto dominio:
 Herramientas de software:
 * DBeaver
 * MySQL
-* MATLAB
 * Figma
 * PowerBI
 * Unity
