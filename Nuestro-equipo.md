@@ -93,7 +93,7 @@ Herramientas de software:
 
 
 # (Desarrollador) María Quetzalli
-* Habilidades:
+Habilidades:
 * Comunicación efectiva
 * Trabajo en equipo
 * Pensamiento analítico
