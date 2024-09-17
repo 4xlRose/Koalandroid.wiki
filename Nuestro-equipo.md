@@ -38,14 +38,14 @@ Lenguajes de alto dominio:
 *HTML/CSS
 
 Herramientas de software:
-*DBeaver
-*MySQL
-*MATLAB
-*Figma
-*PowerBI
-*Unity
-*Tableau
-*PowerApps
+* DBeaver
+* MySQL
+* MATLAB
+* Figma
+* PowerBI
+* Unity
+* Tableau
+* PowerApps
 
 
 # (Desarrollador) Alejandro Negrete
