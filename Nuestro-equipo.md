@@ -19,10 +19,34 @@ Herramientas de software:
 
 # (Co-líder) Axel Grande
 Habilidades:
+* Resolución de problemas
+* Comunicación
+* Organización
+* Versatilidad
+*Trabajo en equipo
+*Subdivisión de problemas
+*Elaboración de Front-End/Back-End
+*Modelo de comportamientos 
+*Análisis de datos
+*Uso de metodologías ágiles (SCRUM)
+
 
 Lenguajes de alto dominio:
+* C++
+* Python
+* C#
+*HTML/CSS
 
-Herramientas de software:
+Herramientas de software:
+* DBeaver
+*MySQL
+*MATLAB
+*Figma
+*PowerBI
+*Unity
+*Tableau
+*PowerApps
+
 
 # (Desarrollador) Alejandro Negrete
 Habilidades:
