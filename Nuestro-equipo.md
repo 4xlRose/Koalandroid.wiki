@@ -68,7 +68,7 @@ Lenguajes de alto dominio:
 * C++
 * C#
 * CSS 
-* <html>
+* html
 * Python
 
 Herramientas de software:
